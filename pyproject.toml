@@ -1,0 +1,14 @@
+[project]
+name = "iterable-image-path-saver"
+description = "ComfyUI custom node for saving image batches to matching local file paths."
+version = "1.0.0"
+license = { file = "LICENSE.txt" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/comfyui-iterable-image-path-saver"
+
+[tool.comfy]
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "Iterable Image Path Saver"
+Icon = ""
