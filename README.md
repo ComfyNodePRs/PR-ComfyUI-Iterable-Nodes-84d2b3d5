@@ -1,6 +1,6 @@
-# Iterable Image Path Saver for ComfyUI
+# Iterable Nodes for ComfyUI
 
-A small ComfyUI custom node for saving an image batch to matching local file paths.
+Small ComfyUI custom nodes for iterable image and path workflows.
 
 ## Node
 
@@ -49,23 +49,37 @@ Clone this repository into your ComfyUI `custom_nodes` folder:
 
 ```powershell
 cd C:/path/to/ComfyUI/custom_nodes
-git clone https://github.com/YOUR_USERNAME/comfyui-iterable-image-path-saver.git
+git clone https://github.com/mdl262/ComfyUI-Iterable-Nodes.git
 ```
 
 Restart ComfyUI after installation.
 
-## Publishing Notes
+## Install With ComfyUI-Manager
 
-Before publishing to the Comfy Registry, update `pyproject.toml`:
+After this package is published to the Comfy Registry, it can be installed from ComfyUI-Manager by searching for:
 
-- Replace `YOUR_USERNAME` in the repository URL.
-- Replace `YOUR_PUBLISHER_ID` with your Comfy Registry publisher id.
-- Choose a final package name. The `project.name` is permanent after publishing.
+```text
+Iterable Nodes
+```
 
-Then publish with:
+## Publish To Comfy Registry
+
+This repository includes the required Registry metadata in `pyproject.toml`.
+
+The Registry package id is:
+
+```text
+iterable-nodes
+```
+
+That id is permanent after the first publish.
+
+To publish manually:
 
 ```powershell
 comfy node publish
 ```
+
+To publish from GitHub Actions, add a repository secret named `REGISTRY_ACCESS_TOKEN` with your Comfy Registry API key, then run the `Publish to Comfy Registry` workflow.
 
 Official docs: https://docs.comfy.org/registry/publishing
